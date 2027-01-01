@@ -1,0 +1,11 @@
+{
+  "name": "terraforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Terraforge — Voxel Edition. Single-file Vite/React/Three.js build, imported exactly from the source preview.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "license": "ISC"
+}
